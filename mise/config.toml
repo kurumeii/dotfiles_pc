@@ -4,3 +4,4 @@ node = ["latest", "lts"]
 bun = "latest"
 uv = "latest"
 rust = "latest"
+java = "latest"

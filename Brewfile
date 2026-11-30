@@ -43,6 +43,8 @@ brew "git"
 brew "git-filter-repo"
 # Modern implementation of the Git-flow branching model
 brew "git-flow-next"
+# Open-source GitLab command-line tool
+brew "glab"
 # Extra themes for the GNOME desktop environment
 brew "gnome-themes-extra"
 # Tool for glamorous shell scripts
@@ -69,6 +71,10 @@ brew "oh-my-posh"
 brew "podman-compose"
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
+# Object-relational database system
+brew "postgresql@16", link: true
+# Rsync for cloud storage
+brew "rclone"
 # SVG rendering tool and library
 brew "resvg"
 # Search tool like grep and The Silver Searcher
@@ -97,3 +103,6 @@ cask "keepassxc"
 cask "obsidian"
 # Gecko based web browser
 cask "zen"
+uv "serena-agent"
+uv "specify-cli"
+flatpak "org.ladybird.Ladybird", remote: "ladybird"
