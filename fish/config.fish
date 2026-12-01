@@ -1,3 +1,8 @@
+# Keep $SHELL pointing at fish so child processes (opencode panes, herdr) don't inherit the login session's bash value.
+if test -x /home/linuxbrew/.linuxbrew/bin/fish
+    set -gx SHELL /home/linuxbrew/.linuxbrew/bin/fish
+end
+
 if test -x /home/linuxbrew/.linuxbrew/bin/brew
     eval (/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 end
