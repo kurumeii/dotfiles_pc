@@ -1,7 +1,7 @@
 {
   "$schema": "https://opencode.ai/v2/cli.json",
   "theme": {
-    "name": "system"
+    "name": "opencode"
   },
   "plugins": [
     "./herdr-opencode",
@@ -20,7 +20,7 @@
     "thinking": "hide",
     "markdown": "rendered",
     "grouping": "auto",
-    "verbosity": "medium",
+    "verbosity": "low",
     "image_preview": true,
     "permissions": "autoaccept",
     "sidebar": "auto"
@@ -41,3 +41,4 @@
     "acceleration": true
   }
 }
+
