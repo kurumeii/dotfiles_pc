@@ -76,6 +76,8 @@ dotter deploy --packages default windows
 - API keys are injected via Dotter templating from KeePassXC lookups (see `local.example.toml`)
 - Windows-specific files are gated with `[windows.files]` in dotter config; Linux with `[linux.files]`
 - Git uses `difft` (difftastic) as external diff tool and `nvim` as merge tool
+- Commit subjects must be `type(scope): summary` — type is `feat|fix|chore|refactor|docs|test|style|perf|build|ci`, scope is the tool or directory touched (`nvim`, `fish`, `opencode`, `herdr`, `herdr-app`, `mise`, `brew`, `bootstrap`, ...). Merges and reverts are exempt.
+- `.githooks/commit-msg` enforces that format; enable it per clone with `git config core.hooksPath .githooks`
 
 ## AI/Agent Skills
 

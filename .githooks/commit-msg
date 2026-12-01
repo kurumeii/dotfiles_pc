@@ -1,0 +1,18 @@
+#!/bin/sh
+# Require `type(scope): summary` for commit subjects.
+# Installed via: git config core.hooksPath .githooks
+
+subject=$(head -n 1 "$1")
+
+# Let merges, reverts and autosquash fixups through untouched.
+case "$subject" in
+"Merge "* | "Revert "* | "revert "* | "fixup! "* | "squash! "* | "amend! "*) exit 0 ;;
+esac
+
+if ! printf '%s' "$subject" | grep -qE '^[a-z]+\([a-z0-9._-]+\)!?: .+'; then
+	printf '%s\n' \
+		"commit-msg: subject must be 'type(scope): summary'" \
+		"  got: $subject" \
+		"  e.g. feat(opencode): use fish for terminal panes" >&2
+	exit 1
+fi
