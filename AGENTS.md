@@ -35,6 +35,8 @@ Cross-platform (Linux + Windows) personal dotfiles managed by **Dotter** with Ha
 | `mimocode/`         | MimoCode AI coding tool              | `~/.config/mimocode`      |
 | `opencode/`         | OpenCode AI coding tool              | `~/.config/opencode`      |
 | `serena/`           | Serena global memories               | `~/.serena/memories`      |
+| `systemd/`          | systemd user units                   | `~/.config/systemd/user`  |
+| `teams-for-linux/`  | teams-for-linux snap tray icon fix   | `~/.local/bin`            |
 | `commandcode/`      | Command Code commands                | `~/.commandcode/commands` |
 | `.commandcode/`     | Command Code settings, MCP, skills   | `~/.commandcode/`         |
 

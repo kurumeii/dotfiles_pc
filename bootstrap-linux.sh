@@ -78,6 +78,10 @@ done
 update-desktop-database "$APPS_DIR" 2>/dev/null || true
 gtk-update-icon-cache -f -t "$ICONS_DIR" 2>/dev/null || true
 
+# teams-for-linux (snap): expose tray icon files to GNOME Shell (see teams-for-linux/)
+systemctl --user enable --now teams-tray-icon-fix.service 2>/dev/null ||
+  echo "warning: could not enable teams-tray-icon-fix.service" >&2
+
 # Install Neovim plugins from nvim-pack-lock.json (vim.pack restores the whole lockfile on first use).
 # Requires the nvim config to be deployed first (dotter deploy).
 if command -v nvim >/dev/null 2>&1 && [ -f "$HOME/.config/nvim/init.lua" ]; then

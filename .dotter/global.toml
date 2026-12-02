@@ -42,6 +42,8 @@ herdr-core = "~/.config/herdr-core"
 rio = { target = "~/.config/rio", type = "template" }
 "opencode/cli.json" = "~/.config/opencode/cli.json"
 "systemd/sh.brew.herdr.service.d/path.conf" = "~/.config/systemd/user/sh.brew.herdr.service.d/path.conf"
+"systemd/teams-tray-icon-fix.service" = "~/.config/systemd/user/teams-tray-icon-fix.service"
+"teams-for-linux/teams-tray-icon-fix.sh" = "~/.local/bin/teams-tray-icon-fix"
 [linux.variables]
 shell = "/home/linuxbrew/.linuxbrew/bin/fish"
 disk = "/"

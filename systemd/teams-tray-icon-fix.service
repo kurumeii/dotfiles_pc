@@ -1,0 +1,15 @@
+[Unit]
+Description=Expose teams-for-linux snap tray icon files to GNOME Shell
+Documentation=https://github.com/IsmaelMartinez/teams-for-linux/issues/2239
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/teams-tray-icon-fix
+StandardOutput=append:%h/.local/state/teams-tray-icon-fix.log
+StandardError=inherit
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target
