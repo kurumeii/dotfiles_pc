@@ -13,15 +13,13 @@ return {
         -- NOTE: a string value becomes the default target, which must be 'cmd' or 'msg';
         -- 'pager' is only valid per kind/trigger (a string "pager" crashes msg_clear()).
         targets = "cmd",
-        cmd = { -- Options related to messages in the cmdline window.
-          height = 0.5, -- Maximum height while expanded for messages beyond 'cmdheight'.
-        },
+        -- NOTE: 'timeout' (msg window) and 'maxheight' (expanded cmdline) moved to the
+        -- 'messagesopt' option; defaults are 4000 ms / 50% of 'lines'.
         dialog = { -- Options related to dialog window.
           height = 0.5, -- Maximum height.
         },
         msg = { -- Options related to msg window.
           height = 0.5, -- Maximum height.
-          timeout = 4000, -- Time a message is visible in the message window.
         },
         pager = { -- Options related to message window.
           height = 1, -- Maximum height.
