@@ -74,7 +74,7 @@ return {
     end,
   },
   {
-    "nvim-treesitter-context",
+    "nvim-treesitter/nvim-treesitter-context",
     event = "BufReadPost",
     after = function()
       require("treesitter-context").setup({
