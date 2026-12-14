@@ -36,6 +36,14 @@ if command -v apt-get >/dev/null 2>&1 && [ -f "$DIR/apt/packages.txt" ]; then
   fi
 fi
 
+# Third-party .deb builds that have no apt repo (each script is idempotent and version-checked).
+if command -v apt-get >/dev/null 2>&1; then
+  for deb in "$DIR"/apt/debs/*.sh; do
+    [ -f "$deb" ] || continue
+    bash "$deb" || echo "warning: apt deb script failed: $deb" >&2
+  done
+fi
+
 # Herdr plugins from herdr/plugins.txt (idempotent)
 if command -v herdr >/dev/null 2>&1 && [ -f "$DIR/herdr/plugins.txt" ]; then
   installed="$(herdr plugin list 2>/dev/null || true)"

@@ -8,7 +8,7 @@ Cross-platform (Linux + Windows) personal dotfiles managed by **Dotter** with Ha
 
 **Templating:** Config files use `{{variable}}` and `{{#if dotter.packages.linux}}` / `{{#if dotter.packages.windows}}` conditionals. Variables are defined in `.dotter/local.toml`; examples in `.dotter/local.example.toml`.
 
-**Bootstrap:** `bootstrap-linux.sh` installs Homebrew (Linuxbrew), runs `brew bundle --file=Brewfile`, sets up KeePassXC desktop entry, and bootstraps Neovim plugins.
+**Bootstrap:** `bootstrap-linux.sh` installs Homebrew (Linuxbrew), runs `brew bundle --file=Brewfile`, syncs apt (`apt/repos/*.sh`, `apt/packages.txt`, `apt/debs/*.sh`), sets up KeePassXC desktop entry, and bootstraps Neovim plugins.
 
 ## Directory Layout
 
